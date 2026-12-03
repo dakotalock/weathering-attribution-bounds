@@ -1,0 +1,13 @@
+case,scope,total_eq,silicate_eq,carbonate_route_eq,lower_intersection_eq,upper_intersection_eq,evidence
+aligned,cell_1,100,90,85,75,85,synthetic
+aligned,cell_2,100,10,15,0,10,synthetic
+aligned,pooled,200,100,100,0,100,synthetic
+aligned,separately_closed,200,100,100,75,95,synthetic
+opposed,cell_1,100,90,15,5,15,synthetic
+opposed,cell_2,100,10,85,0,10,synthetic
+opposed,pooled,200,100,100,0,100,synthetic
+opposed,separately_closed,200,100,100,5,25,synthetic
+mixed,cell_1,100,50,50,0,50,synthetic
+mixed,cell_2,100,50,50,0,50,synthetic
+mixed,pooled,200,100,100,0,100,synthetic
+mixed,separately_closed,200,100,100,0,100,synthetic
